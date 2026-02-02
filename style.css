@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #333;
+  padding: 10px;
+}
+.navbar a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+footer {
+  background: #eee;
+  padding: 10px;
+  margin-top: 50px;
+}
